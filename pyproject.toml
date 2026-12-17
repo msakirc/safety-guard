@@ -7,7 +7,7 @@ name = "safety_guard"
 version = "0.1.0"
 description = "Pre-action guard for agent shell commands: hard blocklist, git collision guards, reversibility-based approval."
 readme = "README.md"
-license = "MIT"
+license = "LicenseRef-PolyForm-Strict-1.0.0"
 authors = [{ name = "Sakir Cimen" }]
 keywords = ["ai-safety", "guardrails", "ai-agents", "shell", "git", "kutai"]
 classifiers = [
